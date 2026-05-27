@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><link rel="stylesheet" href="../colors_and_type.css"><title>Graphic elements</title>
+<style>
+  body { padding: 18px 24px; background:#fff;}
+  .head { display:flex; align-items:baseline; gap:12px; margin-bottom: 18px;}
+  .head h4 { font-size: 16px; font-weight:600; margin:0;}
+  .head span { font-size: 12px; color: var(--fg-muted);}
+  .row { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 24px; align-items: end;}
+  .pad { display:flex; flex-direction:column; align-items:center; gap: 12px; min-height: 130px; justify-content: flex-end;}
+  .circle { width: 88px; height: 88px; border-radius: 50%; background: #C1B1FF;}
+  .box { width: 110px; height: 70px; border-radius: 14px; background: #1E1E28;}
+  .line { width: 120px; height: 2px; background: #1E1E28; border-radius: 1px;}
+  .line.thick { height: 8px;}
+  .lbl { font-size: 11px; color: var(--fg-muted); font-weight: 500; text-align:center;}
+  .lbl b { display:block; color: var(--fg-primary); font-size: 12px; font-weight: 600;}
+  .lines { display: flex; flex-direction: column; gap: 14px; align-items: center;}
+  .dots { display: grid; grid-template-columns: repeat(7, 6px); gap: 6px;}
+  .dots i { width:6px; height:6px; border-radius:50%; background:#1E1E28; display: block;}
+</style></head><body>
+<div class="head"><h4>Graphic elements</h4><span>Circle · Box · Line — the three brand shapes</span></div>
+<div class="row">
+  <div class="pad">
+    <div class="circle"></div>
+    <div class="lbl"><b>The Circle</b>Icon halo · accent dot · map dot</div>
+  </div>
+  <div class="pad">
+    <div class="box"></div>
+    <div class="lbl"><b>The Box</b>Rounded-corner content container</div>
+  </div>
+  <div class="pad">
+    <div class="lines"><div class="line"></div><div class="line thick"></div></div>
+    <div class="lbl"><b>The Line</b>Long &amp; thin / short &amp; thick</div>
+  </div>
+  <div class="pad">
+    <div class="dots">
+      <i style="opacity:.2"></i><i style="opacity:.4"></i><i style="opacity:.6"></i><i style="opacity:.85"></i><i style="opacity:.6"></i><i style="opacity:.4"></i><i style="opacity:.2"></i>
+    </div>
+    <div class="lbl"><b>Dot wave</b>Employer Brand pattern only</div>
+  </div>
+</div>
+</body></html>

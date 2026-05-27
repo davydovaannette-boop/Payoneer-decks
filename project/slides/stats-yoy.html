@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><link rel="stylesheet" href="../colors_and_type.css">
+<title>Stats · YoY</title>
+<style>
+  html, body { margin: 0; background: #fff;}
+  .slide {
+    width: 1280px; height: 720px; position: relative; background:#fff;
+    color:#1E1E28; font-family: var(--font-family-base);
+    display: flex; flex-direction: column; padding: 56px 64px;
+  }
+  .top { display:flex; justify-content:space-between; align-items:center;}
+  .logo { height: 26px;}
+  .pgnum { font-size: 13px; color: var(--fg-muted); font-weight: 600; letter-spacing: .08em;}
+  .head { margin: 32px 0 12px;}
+  .eyebrow { font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #0033FF; margin-bottom: 10px;}
+  .slide h1 { font-size: 48px; font-weight: 600; line-height: 1.05; letter-spacing: -.02em; margin: 0; max-width: 900px; color: #1E1E28;}
+  .sub { font-size: 17px; font-weight: 400; color: #4B4B53; max-width: 760px; margin: 14px 0 0; line-height: 1.45;}
+  .stats { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 36px;}
+  .stat { background: #F1F2F7; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 14px; justify-content: space-between;}
+  .stat .fig { font-size: 84px; font-weight: 700; line-height: 1; letter-spacing: -.025em; color: #1E1E28;}
+  .stat .lbl { font-size: 15px; line-height: 1.45; color: #1E1E28;}
+  .chip { display: inline-flex; align-items: center; gap: 6px; padding: 5px 14px; border-radius: 999px; font-size: 13px; font-weight: 600; align-self: flex-start;}
+  .chip.up { background: #E5F1E9; color: #1C8363;}
+  .chip.down { background: #FDEAEB; color: #BC0001;}
+  .footer { display:flex; justify-content:space-between; font-size: 12px; color: var(--fg-muted); margin-top: 24px;}
+</style></head>
+<body>
+<div class="slide" data-screen-label="26 Stats YoY">
+  <div class="top">
+    <img class="logo" src="../assets/logos/Payoneer_Master_Logo_OnWhite_RGB.png" alt="Payoneer">
+    <div class="pgnum">12</div>
+  </div>
+  <div class="head">
+    <div class="eyebrow">By the numbers · Q1 FY26</div>
+    <h1>Cross-border volume keeps compounding.</h1>
+    <p class="sub">Three signals from this quarter that show where the platform is heading next — and where we'll lean in.</p>
+  </div>
+  <div class="stats">
+    <div class="stat">
+      <div>
+        <div class="fig">$6.1B</div>
+        <div class="lbl">Quarterly platform volume processed across the Payoneer financial stack.</div>
+      </div>
+      <div class="chip up">↑ +9% YoY</div>
+    </div>
+    <div class="stat">
+      <div>
+        <div class="fig">2M+</div>
+        <div class="lbl">Active SMB customers operating cross-border on Payoneer this quarter.</div>
+      </div>
+      <div class="chip up">↑ +13% YoY</div>
+    </div>
+    <div class="stat">
+      <div>
+        <div class="fig">3.2%</div>
+        <div class="lbl">Blended take rate, down as we lean into higher-margin financial services.</div>
+      </div>
+      <div class="chip down">↓ −8% YoY</div>
+    </div>
+  </div>
+  <div class="footer"><div>Confidential | Q1 2026 Town Hall</div><div>* All figures preliminary. See Q1 release for audited numbers.</div></div>
+</div>
+</body></html>

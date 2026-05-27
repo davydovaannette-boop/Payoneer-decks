@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><link rel="stylesheet" href="../colors_and_type.css"><title>Casing rules</title>
+<style>
+  body { padding: 18px 24px; background:#fff;}
+  .head { display:flex; align-items:baseline; gap:12px; margin-bottom: 14px;}
+  .head h4 { font-size: 16px; font-weight:600; margin:0;}
+  .head span { font-size: 12px; color: var(--fg-muted);}
+  .rows { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px;}
+  .ex { padding: 12px 14px; border-radius: 10px; background: #F1F2F7; }
+  .ex .l { font-size: 10.5px; color: var(--fg-muted); font-weight: 600; letter-spacing: .06em; text-transform: uppercase; margin-bottom: 8px;}
+  .ex .s { font-size: 16px; font-weight: 600; color: var(--fg-primary); line-height: 1.15;}
+  .ex.no { background: #FFF; outline: 1px dashed #FFCCF2; outline-offset: -2px;}
+  .ex.no .s { color: #78787E; text-decoration: line-through; text-decoration-color: #FFCCF2;}
+</style></head><body>
+<div class="head"><h4>Letter casing</h4><span>Sentence case is the default · ALL CAPS is reserved for oversized impact</span></div>
+<div class="rows">
+  <div class="ex"><div class="l">Sentence case · default</div><div class="s">Get paid like a local with virtual accounts in 10+ currencies.</div></div>
+  <div class="ex"><div class="l">ALL CAPS · campaign only</div><div class="s" style="letter-spacing:.04em">PAYONEER TAKES ACTION</div></div>
+  <div class="ex no"><div class="l">Title Case · avoid</div><div class="s">Get Paid Like A Local With Virtual Accounts</div></div>
+</div>
+</body></html>

@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Payoneer · Icon library</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { background: #fff; padding: 32px 40px; }
+  header { display: flex; align-items: baseline; gap: 18px; margin-bottom: 28px; flex-wrap: wrap;}
+  header h1 { font-size: 28px; font-weight: 600; letter-spacing: -.01em; margin: 0; }
+  header p { font-size: 14px; color: var(--fg-muted); margin: 0; max-width: 540px; }
+  .toolbar { margin-left: auto; display: flex; gap: 12px; align-items: center;}
+  .toolbar input {
+    width: 240px; padding: 9px 14px; border: 1px solid #D9D9D9; border-radius: 8px;
+    font-family: var(--font-family-base); font-size: 14px; outline: 0;
+  }
+  .toolbar input:focus { border-color: #0033FF; box-shadow: 0 0 0 3px rgba(0,51,255,.12);}
+  .toolbar .seg { display: flex; gap: 0; border: 1px solid #D9D9D9; border-radius: 8px; overflow: hidden;}
+  .toolbar .seg button {
+    background: #fff; border: 0; padding: 8px 14px; font-size: 13px; color: #1E1E28;
+    font-family: inherit; cursor: pointer; border-right: 1px solid #D9D9D9;
+  }
+  .toolbar .seg button:last-child { border-right: 0; }
+  .toolbar .seg button.on { background: #1E1E28; color: #fff; }
+
+  .group { margin-bottom: 36px; }
+  .group h2 { font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--fg-muted); margin: 0 0 14px; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+    gap: 8px;
+  }
+  .ic {
+    display: flex; flex-direction: column; align-items: center; gap: 8px;
+    padding: 18px 10px 12px; border-radius: 10px;
+    background: #fff; border: 1px solid #F1F2F7;
+    cursor: pointer; transition: background .15s, border-color .15s;
+  }
+  .ic:hover { background: #F1F2F7; border-color: #E5E9F1;}
+  .ic .glyph {
+    width: 36px; height: 36px; color: #1E1E28;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .ic .glyph img { width: 100%; height: 100%; display: block; }
+  .ic .name { font-size: 10.5px; color: var(--fg-muted); font-weight: 500; text-align: center; word-break: break-word; line-height: 1.25;}
+
+  /* Halo'd preview mode */
+  body[data-mode="halo"] .ic .glyph {
+    width: 50px; height: 50px; border-radius: 50%; background: #C1B1FF;
+    padding: 9px;
+  }
+  /* Dark mode preview */
+  body[data-mode="dark"] { background: #1E1E28; }
+  body[data-mode="dark"] header h1 { color: #fff; }
+  body[data-mode="dark"] header p { color: rgba(255,255,255,0.6); }
+  body[data-mode="dark"] .group h2 { color: rgba(255,255,255,0.55);}
+  body[data-mode="dark"] .ic { background: #1E1E28; border-color: #35353E;}
+  body[data-mode="dark"] .ic:hover { background: #35353E; border-color: #4B4B53;}
+  body[data-mode="dark"] .ic .glyph { color: #fff; }
+  body[data-mode="dark"] .ic .name { color: rgba(255,255,255,0.55);}
+  body[data-mode="dark"] .toolbar input { background: #35353E; border-color: #4B4B53; color: #fff;}
+  body[data-mode="dark"] .toolbar .seg { border-color: #4B4B53;}
+  body[data-mode="dark"] .toolbar .seg button { background: #1E1E28; color: #fff; border-color: #4B4B53;}
+  body[data-mode="dark"] .toolbar .seg button.on { background: #fff; color: #1E1E28;}
+
+  .empty { padding: 60px 20px; text-align: center; color: var(--fg-muted); font-size: 14px;}
+</style>
+</head>
+<body data-mode="plain">
+
+<header>
+  <div>
+    <h1>Icon library</h1>
+    <p>Level-1 line icons from the Payoneer marketing system · <span id="count"></span> icons · single-path SVG · <code>currentColor</code>.</p>
+  </div>
+  <div class="toolbar">
+    <input id="q" placeholder="Search icons…" type="search">
+    <div class="seg" role="tablist">
+      <button data-mode="plain" class="on">Plain</button>
+      <button data-mode="halo">Halo</button>
+      <button data-mode="dark">Dark</button>
+    </div>
+  </div>
+</header>
+
+<main id="root"></main>
+
+<script>
+const ICON_GROUPS = [
+  { title: "Currency & payments", items: [
+    "card", "bill", "coins", "currencies", "exchange", "manage-currencies",
+    "money-in", "money-out", "get-money", "withdraw", "balance", "transfer",
+    "adding-funds", "add-payment", "fast-payment", "secure-payment",
+    "bill-dollar", "bill-euro", "bill-pound", "bill-yen",
+    "coin-dollar", "coin-euro", "coin-pound", "coin-yen",
+  ]},
+  { title: "Business & growth", items: [
+    "business", "business-growth", "growth", "entrepreneur", "enterprise",
+    "ecommerce", "shopping-cart", "marketing", "partnership", "collaboration",
+    "goal", "creativity", "flexibility", "trophy", "award", "award-gift",
+    "blog", "community", "instructions",
+  ]},
+  { title: "People & accounts", items: [
+    "user", "users", "add-user", "avatar", "support", "support-chat",
+    "message", "notification", "network",
+  ]},
+  { title: "Security & trust", items: [
+    "security", "password", "password-protected", "enter-password", "touch-id",
+    "detection", "doc", "doc-approved", "certificate", "cheque",
+    "thumbs-up", "vat", "lower-fees", "reduced-fees", "zero-fees",
+  ]},
+  { title: "Devices & locations", items: [
+    "mobile", "mobile-currency", "desktop", "laptop", "globe", "local",
+    "languages", "travel-plane", "shipping", "bank",
+  ]},
+  { title: "Time", items: [
+    "time", "time-clock", "calendar", "date-time", "fast",
+  ]},
+  { title: "Navigation", items: [
+    "arrow-left", "arrow-right", "arrow-up", "arrow-down", "arrow-right-long",
+    "chevron-left", "chevron-right", "chevron-up", "chevron-down",
+    "close",
+  ]},
+  { title: "System", items: [
+    "tick", "tick-list", "info", "info-black", "view", "settings", "edit",
+    "play", "play-outline", "click", "drag-and-drop", "flag", "favorite", "star",
+  ]},
+];
+
+const root = document.getElementById('root');
+const q = document.getElementById('q');
+const total = ICON_GROUPS.reduce((s, g) => s + g.items.length, 0);
+document.getElementById('count').textContent = total;
+
+function render(filter = "") {
+  filter = filter.trim().toLowerCase();
+  root.innerHTML = "";
+  let visible = 0;
+  for (const group of ICON_GROUPS) {
+    const items = group.items.filter(n => !filter || n.includes(filter));
+    if (!items.length) continue;
+    visible += items.length;
+    const section = document.createElement('section');
+    section.className = 'group';
+    section.innerHTML = `<h2>${group.title} · ${items.length}</h2><div class="grid"></div>`;
+    const grid = section.querySelector('.grid');
+    for (const name of items) {
+      const cell = document.createElement('div');
+      cell.className = 'ic';
+      cell.title = name;
+      cell.innerHTML = `<div class="glyph"><img src="../assets/icons/${name}.svg" alt=""></div><div class="name">${name}</div>`;
+      cell.onclick = () => {
+        navigator.clipboard?.writeText(`<img src="assets/icons/${name}.svg" alt="${name}">`);
+        cell.style.background = "#FFCCF2";
+        setTimeout(() => cell.style.background = "", 300);
+      };
+      grid.appendChild(cell);
+    }
+    root.appendChild(section);
+  }
+  if (!visible) root.innerHTML = `<div class="empty">No icons matching "${filter}"</div>`;
+}
+
+q.addEventListener('input', () => render(q.value));
+document.querySelectorAll('.seg button').forEach(b => {
+  b.addEventListener('click', () => {
+    document.querySelectorAll('.seg button').forEach(x => x.classList.remove('on'));
+    b.classList.add('on');
+    document.body.dataset.mode = b.dataset.mode;
+  });
+});
+
+render();
+</script>
+</body>
+</html>

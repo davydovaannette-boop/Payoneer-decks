@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><link rel="stylesheet" href="../colors_and_type.css"><title>Midnight Blue</title>
+<style>
+  body { padding: 20px 24px; background:#fff; }
+  .head { display: flex; align-items: baseline; gap: 12px; margin-bottom: 14px;}
+  .head h4 { font-size: 16px; font-weight: 600; margin: 0; }
+  .head span { font-size: 12px; color: var(--fg-muted); }
+  .swatches { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px;}
+  .sw { display:flex; flex-direction:column; gap: 6px; }
+  .chip { height: 64px; border-radius: 8px; }
+  .lbl { display:flex; justify-content:space-between; font-size: 11px; color: var(--fg-muted); font-weight:500;}
+  .lbl b { color: var(--fg-primary); font-weight: 600;}
+  .main { position: relative; }
+  .main::after { content:"main"; position:absolute; right:6px; top:6px; font-size:9px; font-weight:600; color:#fff; background:rgba(0,0,0,0.25); padding:2px 6px; border-radius:999px; letter-spacing:.04em; text-transform:uppercase;}
+</style></head><body>
+<div class="head"><h4>Midnight Blue</h4><span>Brand Secondary · Trust & Expertise</span></div>
+<div class="swatches">
+  <div class="sw"><div class="chip" style="background:#E5E9F1"></div><div class="lbl"><b>100</b><span>#E5E9F1</span></div></div>
+  <div class="sw"><div class="chip" style="background:#CCD3E3"></div><div class="lbl"><b>200</b><span>#CCD3E3</span></div></div>
+  <div class="sw"><div class="chip" style="background:#99A7C7"></div><div class="lbl"><b>300</b><span>#99A7C7</span></div></div>
+  <div class="sw"><div class="chip" style="background:#667BAB"></div><div class="lbl"><b>400</b><span>#667BAB</span></div></div>
+  <div class="sw"><div class="chip" style="background:#334F8F"></div><div class="lbl"><b>600</b><span>#334F8F</span></div></div>
+  <div class="sw"><div class="chip main" style="background:#002373"></div><div class="lbl"><b>800</b><span>#002373</span></div></div>
+</div>
+</body></html>

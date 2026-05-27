@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><link rel="stylesheet" href="../colors_and_type.css"><title>Feature box</title>
+<style>
+  body { padding: 18px 24px; background:#fff;}
+  .head { display:flex; align-items:baseline; gap:12px; margin-bottom: 14px;}
+  .head h4 { font-size: 16px; font-weight:600; margin:0;}
+  .head span { font-size: 12px; color: var(--fg-muted);}
+  .fb {
+    background: #F1F2F7; border-radius: 20px; padding: 24px; max-width: 640px;
+    display: grid; grid-template-columns: 1fr 220px; gap: 18px; align-items: stretch;
+  }
+  .icon-box { width: 50px; height: 50px; border-radius: 50%; background: #C1B1FF; color: #1E1E28; display:flex; align-items:center; justify-content:center;}
+  .icon-box img { width: 32px; height: 32px;}
+  .title { font-size: 22px; font-weight: 600; line-height: 1.18; letter-spacing: -.02em; color: #1E1E28; margin: 16px 0 10px;}
+  .body { font-size: 15px; line-height: 1.55; color: #1E1E28; margin: 0 0 14px;}
+  .btn { display: inline-flex; align-items:center; gap: 8px; padding: 7px 20px; background: #1E1E28; color: #fff; border-radius: 6px; font-size: 14px; font-weight: 500;}
+  .illus { background: #fff; border-radius: 16px; display:flex; align-items:center; justify-content:center; box-shadow: 0 2px 4px rgba(153,167,199,0.10), 0 8px 8px rgba(153,167,199,0.08); position:relative; overflow:hidden;}
+  .illus .dot { position:absolute; border-radius:50%;}
+  .illus .person { width: 90%; height: 90%; border-radius: 50%; background: radial-gradient(circle at 50% 35%, #FFE0F7 0%, #FFCCF2 60%, #C1B1FF 100%);}
+</style></head><body>
+<div class="head"><h4>Feature box</h4><span>1280-grid · 413×572 module · radius 20 · F1F2F7 surface</span></div>
+<div class="fb">
+  <div>
+    <div class="icon-box"><img src="../assets/icons/mobile-currency.svg" alt=""></div>
+    <h3 class="title">One platform is all you need</h3>
+    <p class="body">From simplifying international payments to cutting workflow complexity, Payoneer is the all-in-one financial services platform for businesses with global ambitions.</p>
+    <button class="btn">Learn more</button>
+  </div>
+  <div class="illus">
+    <div class="person"></div>
+    <div class="dot" style="left:8%; top:14%; width: 36px; height: 36px; background:#C1B1FF; box-shadow: 0 4px 12px rgba(84,63,166,0.20);"></div>
+    <div class="dot" style="right:8%; bottom:18%; width: 28px; height: 28px; background:#FFCCF2;"></div>
+  </div>
+</div>
+</body></html>

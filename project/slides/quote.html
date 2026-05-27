@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><link rel="stylesheet" href="../colors_and_type.css">
+<title>Quote</title>
+<style>
+  html, body { margin: 0; background: #F1F2F7;}
+  .slide {
+    width: 1280px; height: 720px; position: relative; overflow: hidden;
+    background: #F1F2F7; color: #1E1E28; font-family: var(--font-family-base);
+    display: flex; flex-direction: column; padding: 64px;
+  }
+  .top { display: flex; justify-content: space-between; align-items: center;}
+  .logo { height: 26px;}
+  .pgnum { font-size: 13px; color: var(--fg-muted); font-weight: 600; letter-spacing: .08em;}
+  .body { flex: 1; display: flex; flex-direction: column; justify-content: center;}
+  .quotemark { font-family: Georgia, serif; font-size: 120px; line-height: 0.4; color: #0033FF; margin-bottom: 8px;}
+  .slide blockquote { font-size: 44px; font-weight: 600; line-height: 1.18; letter-spacing: -.02em; margin: 0; color: #1E1E28; max-width: 1050px;}
+  .slide blockquote .em { color: #0033FF;}
+  .attr { display: flex; align-items: center; gap: 16px; margin-top: 40px;}
+  .attr .name { font-weight: 600; font-size: 16px; line-height: 1.25;}
+  .attr .role { font-size: 13px; color: var(--fg-muted);}
+  .sep { width: 1px; height: 32px; background: #D9D9D9;}
+  .footer { display: flex; justify-content: space-between; font-size: 12px; color: var(--fg-muted);}
+</style></head>
+<body>
+<div class="slide" data-screen-label="09 Quote">
+  <div class="top">
+    <img class="logo" src="../assets/logos/Payoneer_Master_Logo_OnWhite_RGB.png" alt="Payoneer">
+    <div class="pgnum">09</div>
+  </div>
+  <div class="body">
+    <div class="quotemark">&ldquo;</div>
+    <blockquote>We sell into seven countries — Payoneer is the <span class="em">only</span> platform that keeps every currency, contract, and client invoice in one calm place.</blockquote>
+    <div class="attr">
+      <div>
+        <div class="name">Marta Wójcik</div>
+        <div class="role">Founder, Studio Nord · Warsaw</div>
+      </div>
+      <div class="sep"></div>
+      <div class="role">Customer story · Marketplaces &amp; SMB</div>
+    </div>
+  </div>
+  <div class="footer"><div>Confidential | Q1 2026 Town Hall</div><div>* Source: Payoneer customer interviews, 2026</div></div>
+</div>
+</body></html>

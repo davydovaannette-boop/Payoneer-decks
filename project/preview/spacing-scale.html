@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><link rel="stylesheet" href="../colors_and_type.css"><title>Spacing scale</title>
+<style>
+  body { padding: 18px 24px; background:#fff;}
+  .head { display:flex; align-items:baseline; gap:12px; margin-bottom: 14px;}
+  .head h4 { font-size: 16px; font-weight:600; margin:0;}
+  .head span { font-size: 12px; color: var(--fg-muted);}
+  .scale { display: flex; align-items: flex-end; gap: 8px; height: 80px;}
+  .step { display:flex; flex-direction: column; align-items: center; gap: 6px;}
+  .bar { background: #1E1E28; border-radius: 2px;}
+  .lbl { font-size: 10px; color: var(--fg-muted); font-weight: 600;}
+  .lbl b { display:block; color: var(--fg-primary); font-size: 11px;}
+</style></head><body>
+<div class="head"><h4>Spacing scale</h4><span>4-pt baseline · feature boxes use 16/24/32 internal padding</span></div>
+<div class="scale">
+  <div class="step"><div class="bar" style="width:24px; height:4px;"></div><div class="lbl"><b>1</b>4</div></div>
+  <div class="step"><div class="bar" style="width:24px; height:8px;"></div><div class="lbl"><b>2</b>8</div></div>
+  <div class="step"><div class="bar" style="width:24px; height:12px;"></div><div class="lbl"><b>3</b>12</div></div>
+  <div class="step"><div class="bar" style="width:24px; height:16px;"></div><div class="lbl"><b>4</b>16</div></div>
+  <div class="step"><div class="bar" style="width:24px; height:20px;"></div><div class="lbl"><b>5</b>20</div></div>
+  <div class="step"><div class="bar" style="width:24px; height:24px;"></div><div class="lbl"><b>6</b>24</div></div>
+  <div class="step"><div class="bar" style="width:24px; height:32px;"></div><div class="lbl"><b>8</b>32</div></div>
+  <div class="step"><div class="bar" style="width:24px; height:40px;"></div><div class="lbl"><b>10</b>40</div></div>
+  <div class="step"><div class="bar" style="width:24px; height:48px;"></div><div class="lbl"><b>12</b>48</div></div>
+  <div class="step"><div class="bar" style="width:24px; height:64px;"></div><div class="lbl"><b>16</b>64</div></div>
+  <div class="step"><div class="bar" style="width:24px; height:80px;"></div><div class="lbl"><b>20</b>80</div></div>
+</div>
+</body></html>

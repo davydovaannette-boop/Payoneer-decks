@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><link rel="stylesheet" href="../colors_and_type.css"><title>Shadows</title>
+<style>
+  body { padding: 18px 24px; background:#fff;}
+  .head { display:flex; align-items:baseline; gap:12px; margin-bottom: 18px;}
+  .head h4 { font-size: 16px; font-weight:600; margin:0;}
+  .head span { font-size: 12px; color: var(--fg-muted);}
+  .row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 24px;}
+  .item { display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 10px 0 4px;}
+  .card-sample { width: 130px; height: 90px; background: #fff; border-radius: 16px; }
+  .halo-sample { width: 64px; height: 64px; border-radius: 50%; background: #C1B1FF; display:flex; align-items:center; justify-content:center; color:#1E1E28; font-weight: 600;}
+  .press-sample { width: 130px; height: 40px; background: #0033FF; color:#fff; border-radius: 6px; display:flex; align-items:center; justify-content:center; font-weight: 600; font-size: 14px;}
+  .lbl { font-size: 11px; color: var(--fg-muted); text-align: center; line-height: 1.35;}
+  .lbl b { display:block; color: var(--fg-primary); font-size: 12px; font-weight: 600;}
+</style></head><body>
+<div class="head"><h4>Elevation system</h4><span>Soft layered drops · never hard 1-step shadows</span></div>
+<div class="row">
+  <div class="item"><div class="card-sample" style="box-shadow: 0 2px 4px rgba(153,167,199,0.10), 0 8px 8px rgba(153,167,199,0.08), 0 17px 10px rgba(153,167,199,0.05), 0 30px 12px rgba(153,167,199,0.01);"></div><div class="lbl"><b>card-soft</b>Content cards · floating UI<br>over light surfaces</div></div>
+  <div class="item"><div class="halo-sample" style="box-shadow: 0 1.2px 1.4px rgba(44,67,75,0.05), 0 4px 3.4px rgba(44,67,75,0.06), 0 10px 10.5px rgba(44,67,75,0.07), 0 18.6px 38px rgba(44,67,75,0.50);">★</div><div class="lbl"><b>icon-halo</b>Lifted icon circles on<br>dark backgrounds</div></div>
+  <div class="item"><div class="press-sample" style="box-shadow: 0 1px 2px rgba(30,30,40,0.10);">Button</div><div class="lbl"><b>press</b>Subtle press feedback<br>no scale, no bounce</div></div>
+</div>
+</body></html>

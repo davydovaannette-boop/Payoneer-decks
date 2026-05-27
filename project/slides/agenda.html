@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><link rel="stylesheet" href="../colors_and_type.css">
+<title>Agenda</title>
+<style>
+  html, body { margin: 0; background:#fff;}
+  .slide {
+    width: 1280px; height: 720px; position: relative; background:#fff;
+    color:#1E1E28; font-family: var(--font-family-base);
+    display: flex; flex-direction: column;
+  }
+  .top { display:flex; justify-content:space-between; align-items:center; padding: 56px 64px 0;}
+  .logo { height: 26px;}
+  .pgnum { font-size: 13px; color: var(--fg-muted); font-weight: 600; letter-spacing: .08em;}
+  .body { flex: 1; padding: 32px 64px 0; display: flex; flex-direction: column; gap: 32px;}
+  .header { display: flex; gap: 18px; align-items: center;}
+  .header .line { width: 60px; height: 2px; background: #1E1E28;}
+  .eyebrow { font-size: 14px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase;}
+  .slide h1 { font-size: 56px; font-weight: 600; line-height: 1; letter-spacing: -.02em; margin: 0; color: #1E1E28;}
+  .list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px 64px; flex: 1;}
+  .row { display: grid; grid-template-columns: 56px 1fr; align-items: baseline; padding: 14px 0; border-top: 1px solid #E9E9E9;}
+  .row .n { font-size: 22px; font-weight: 600; color: #0033FF; letter-spacing: -.01em;}
+  .row .title { font-size: 18px; font-weight: 600; color: #1E1E28; margin-bottom: 4px; line-height: 1.25;}
+  .row .who { font-size: 13px; color: var(--fg-muted); font-weight: 500;}
+  .footer { display:flex; justify-content:space-between; padding: 0 64px 28px; font-size: 12px; color: var(--fg-muted);}
+</style></head>
+<body>
+<div class="slide" data-screen-label="03 Agenda">
+  <div class="top">
+    <img class="logo" src="../assets/logos/Payoneer_Master_Logo_OnWhite_RGB.png" alt="Payoneer">
+    <div class="pgnum">03</div>
+  </div>
+  <div class="body">
+    <div class="header">
+      <span class="line"></span>
+      <div class="eyebrow">Agenda</div>
+    </div>
+    <h1>What we'll cover today.</h1>
+    <div class="list">
+      <div class="row"><div class="n">01</div><div><div class="title">Welcome</div><div class="who">Michelle Wang · VP Investor Relations</div></div></div>
+      <div class="row"><div class="n">02</div><div><div class="title">Our business and opportunity</div><div class="who">Michelle Wang · VP Investor Relations</div></div></div>
+      <div class="row"><div class="n">03</div><div><div class="title">Building the global SMB financial stack</div><div class="who">John Caplan · CEO</div></div></div>
+      <div class="row"><div class="n">04</div><div><div class="title">Accelerating ICP and ARPU growth</div><div class="who">Bea Ordonez · CFO</div></div></div>
+      <div class="row"><div class="n">05</div><div><div class="title">Delivering long-term profitable growth</div><div class="who">Assaf Ronen · Chief Platform Officer</div></div></div>
+      <div class="row"><div class="n">06</div><div><div class="title">Q&amp;A</div><div class="who">All speakers</div></div></div>
+    </div>
+  </div>
+  <div class="footer"><div>Confidential | Q1 2026 Town Hall</div><div>* Click to edit footnote</div></div>
+</div>
+</body></html>

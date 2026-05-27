@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><link rel="stylesheet" href="../colors_and_type.css">
+<title>Numbered content</title>
+<style>
+  html, body { margin: 0; background: #fff;}
+  .slide {
+    width: 1280px; height: 720px; position: relative; background:#fff;
+    color:#1E1E28; font-family: var(--font-family-base);
+    display: flex; flex-direction: column; padding: 56px 64px;
+  }
+  .top { display:flex; justify-content:space-between; align-items:center;}
+  .logo { height: 26px;}
+  .pgnum { font-size: 13px; color: var(--fg-muted); font-weight: 600; letter-spacing: .08em;}
+  .head { margin: 32px 0 36px; }
+  .eyebrow { font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #0033FF; margin-bottom: 12px;}
+  .slide h1 { font-size: 56px; font-weight: 600; line-height: 1; letter-spacing: -.02em; margin: 0; max-width: 980px; color: #1E1E28;}
+  .sub { font-size: 18px; color: #4B4B53; max-width: 760px; margin: 16px 0 0; line-height: 1.5;}
+  .items { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; align-content: start;}
+  .item { display: flex; flex-direction: column; gap: 14px;}
+  .item .n { font-size: 36px; font-weight: 700; color: #0033FF; line-height: 1; letter-spacing: -.02em;}
+  .item .line { width: 36px; height: 2px; background: #1E1E28; border-radius: 1px;}
+  .item h3 { font-size: 22px; font-weight: 600; line-height: 1.18; letter-spacing: -.02em; margin: 0; color: #1E1E28;}
+  .item p { font-size: 15px; line-height: 1.55; color: #1E1E28; margin: 0;}
+  .footer { display:flex; justify-content:space-between; font-size: 12px; color: var(--fg-muted);}
+</style></head>
+<body>
+<div class="slide" data-screen-label="14 Numbered content">
+  <div class="top">
+    <img class="logo" src="../assets/logos/Payoneer_Master_Logo_OnWhite_RGB.png" alt="Payoneer">
+    <div class="pgnum">14</div>
+  </div>
+  <div class="head">
+    <div class="eyebrow">One platform · three capabilities</div>
+    <h1>Everything global business needs, in one place.</h1>
+    <p class="sub">From simplifying international payments to cutting compliance complexity — Payoneer is the all-in-one platform for businesses with global ambitions.</p>
+  </div>
+  <div class="items">
+    <div class="item">
+      <div class="n">01</div>
+      <div class="line"></div>
+      <h3>Get paid like a local</h3>
+      <p>Open virtual receiving accounts in 10+ currencies, and accept payments the way clients pay at home.</p>
+    </div>
+    <div class="item">
+      <div class="n">02</div>
+      <div class="line"></div>
+      <h3>Hold and convert</h3>
+      <p>Hold balances in multiple currencies and convert when the rate works for you — never at a markup.</p>
+    </div>
+    <div class="item">
+      <div class="n">03</div>
+      <div class="line"></div>
+      <h3>Pay anyone, anywhere</h3>
+      <p>Pay suppliers, contractors, and teams in 190+ countries with one click — or schedule recurring bulk payouts.</p>
+    </div>
+  </div>
+  <div class="footer"><div>Confidential | Q1 2026 Town Hall</div><div>* Source: Payoneer platform capability map, 2026</div></div>
+</div>
+</body></html>

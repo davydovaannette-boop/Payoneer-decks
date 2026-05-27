@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Payoneer · Slide templates</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { background: #F1F2F7; padding: 32px 40px; }
+  header { display: flex; align-items: baseline; gap: 18px; margin-bottom: 28px; flex-wrap: wrap;}
+  header h1 { font-size: 28px; font-weight: 600; letter-spacing: -.01em; margin: 0; }
+  header p { font-size: 14px; color: var(--fg-muted); margin: 0; max-width: 560px;}
+  .download {
+    margin-left: auto; display: inline-flex; align-items: center; gap: 10px;
+    padding: 12px 22px; background: #1E1E28; color: #fff; border-radius: 6px;
+    font-size: 14px; font-weight: 500; text-decoration: none;
+  }
+  .download:hover { background: #002373; color: #fff;}
+  .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px;}
+  .card {
+    background: #fff; border-radius: 16px; overflow: hidden;
+    display: flex; flex-direction: column;
+    box-shadow: 0 1px 2px rgba(30,30,40,.04), 0 8px 24px rgba(30,30,40,.05);
+    transition: transform .15s, box-shadow .15s;
+  }
+  .card:hover { transform: translateY(-2px); box-shadow: 0 4px 8px rgba(30,30,40,.06), 0 12px 32px rgba(30,30,40,.08);}
+  .thumb {
+    aspect-ratio: 16/9; background: #1E1E28; overflow: hidden; position: relative;
+  }
+  .thumb iframe {
+    width: 1280px; height: 720px; border: 0;
+    transform: scale(0.5); transform-origin: top left;
+    pointer-events: none;
+  }
+  /* Use a wrapper to crop the scaled iframe */
+  .thumb-wrap {
+    position: absolute; inset: 0; overflow: hidden;
+  }
+  .meta { padding: 18px 22px; display: flex; flex-direction: column; gap: 4px;}
+  .meta .ttl { font-size: 16px; font-weight: 600; color: #1E1E28;}
+  .meta .sub { font-size: 13px; color: var(--fg-muted);}
+  .meta a { font-size: 13px; color: #0033FF; text-decoration: none; margin-top: 6px;}
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Slide templates</h1>
+    <p>Recreations of the official Payoneer master PPT deck, in HTML. 1280 × 720, designed at brand 16:9.</p>
+  </div>
+  <a class="download" href="Payoneer_Master_PPT_Template.pptx" download>
+    Download .pptx ↓
+  </a>
+</header>
+<div class="grid">
+  <a class="card" href="cover.html"><div class="thumb"><div class="thumb-wrap"><iframe src="cover.html" loading="lazy"></iframe></div></div><div class="meta"><div class="ttl">Cover</div><div class="sub">Title slide on Charcoal · dot grid</div></div></a>
+  <a class="card" href="agenda.html"><div class="thumb"><div class="thumb-wrap"><iframe src="agenda.html" loading="lazy"></iframe></div></div><div class="meta"><div class="ttl">Agenda</div><div class="sub">Numbered list with presenter info</div></div></a>
+  <a class="card" href="section-divider.html"><div class="thumb"><div class="thumb-wrap"><iframe src="section-divider.html" loading="lazy"></iframe></div></div><div class="meta"><div class="ttl">Section divider</div><div class="sub">Big two-line section header</div></div></a>
+  <a class="card" href="section-content.html"><div class="thumb"><div class="thumb-wrap"><iframe src="section-content.html" loading="lazy"></iframe></div></div><div class="meta"><div class="ttl">Section content</div><div class="sub">Title + body + side stat callout</div></div></a>
+  <a class="card" href="content-three-up.html"><div class="thumb"><div class="thumb-wrap"><iframe src="content-three-up.html" loading="lazy"></iframe></div></div><div class="meta"><div class="ttl">Numbered three-up</div><div class="sub">01 / 02 / 03 capability columns</div></div></a>
+  <a class="card" href="pillars.html"><div class="thumb"><div class="thumb-wrap"><iframe src="pillars.html" loading="lazy"></iframe></div></div><div class="meta"><div class="ttl">Brand pillars (4-up)</div><div class="sub">"Payoneer takes action" — ways of working</div></div></a>
+  <a class="card" href="big-stat.html"><div class="thumb"><div class="thumb-wrap"><iframe src="big-stat.html" loading="lazy"></iframe></div></div><div class="meta"><div class="ttl">Big stat</div><div class="sub">Oversized number + supporting story</div></div></a>
+  <a class="card" href="stats-yoy.html"><div class="thumb"><div class="thumb-wrap"><iframe src="stats-yoy.html" loading="lazy"></iframe></div></div><div class="meta"><div class="ttl">Three stats · YoY</div><div class="sub">Quarterly metrics with up/down chips</div></div></a>
+  <a class="card" href="quote.html"><div class="thumb"><div class="thumb-wrap"><iframe src="quote.html" loading="lazy"></iframe></div></div><div class="meta"><div class="ttl">Customer quote</div><div class="sub">Pull quote + attribution on Surface</div></div></a>
+  <a class="card" href="closing-cta.html"><div class="thumb"><div class="thumb-wrap"><iframe src="closing-cta.html" loading="lazy"></iframe></div></div><div class="meta"><div class="ttl">Closing / Thank you</div><div class="sub">Wherever your business grows…</div></div></a>
+</div>
+</body>
+</html>

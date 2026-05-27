@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><link rel="stylesheet" href="../colors_and_type.css"><title>Electric Blue</title>
+<style>
+  body { padding: 20px 24px; background:#fff; }
+  .head { display: flex; align-items: baseline; gap: 12px; margin-bottom: 14px;}
+  .head h4 { font-size: 16px; font-weight: 600; margin: 0; }
+  .head span { font-size: 12px; color: var(--fg-muted); }
+  .swatches { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px;}
+  .sw { display:flex; flex-direction:column; gap: 6px; }
+  .chip { height: 64px; border-radius: 8px; }
+  .lbl { display:flex; justify-content:space-between; font-size: 11px; color: var(--fg-muted); font-weight:500;}
+  .lbl b { color: var(--fg-primary); font-weight: 600;}
+  .main { position: relative; }
+  .main::after { content:"main"; position:absolute; right:6px; top:6px; font-size:9px; font-weight:600; color:#fff; background:rgba(0,0,0,0.25); padding:2px 6px; border-radius:999px; letter-spacing:.04em; text-transform:uppercase;}
+</style></head><body>
+<div class="head"><h4>Electric Blue</h4><span>Brand Secondary · Efficiency & Innovation — primary CTA color</span></div>
+<div class="swatches">
+  <div class="sw"><div class="chip" style="background:#99ADFF"></div><div class="lbl"><b>100</b><span>#99ADFF</span></div></div>
+  <div class="sw"><div class="chip" style="background:#6685FF"></div><div class="lbl"><b>200</b><span>#6685FF</span></div></div>
+  <div class="sw"><div class="chip" style="background:#335CFF"></div><div class="lbl"><b>300</b><span>#335CFF</span></div></div>
+  <div class="sw"><div class="chip main" style="background:#0033FF"></div><div class="lbl"><b>500</b><span>#0033FF</span></div></div>
+  <div class="sw"><div class="chip" style="background:#001AE5"></div><div class="lbl"><b>600</b><span>#001AE5</span></div></div>
+</div>
+</body></html>

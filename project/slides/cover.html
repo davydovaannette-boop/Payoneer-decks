@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><link rel="stylesheet" href="../colors_and_type.css">
+<title>Cover</title>
+<style>
+  html, body { margin: 0; background: #1E1E28;}
+  .slide {
+    width: 1280px; height: 720px; position: relative; overflow: hidden;
+    background: #1E1E28; color: #fff; font-family: var(--font-family-base);
+    display: flex; flex-direction: column;
+  }
+  .grid {
+    position: absolute; inset: 0; opacity: 0.08;
+    background-image: radial-gradient(circle, #fff 1px, transparent 1.5px);
+    background-size: 36px 36px;
+    mask-image: radial-gradient(ellipse at 25% 60%, #000 25%, transparent 70%);
+  }
+  .top { display: flex; justify-content: space-between; align-items: center; padding: 56px 64px 0; position: relative;}
+  .logo { height: 28px;}
+  .pgnum { font-size: 13px; color: rgba(255,255,255,0.5); font-weight: 600; letter-spacing: .08em;}
+  .body { flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 0 64px; position: relative;}
+  .subtitle { font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #C1B1FF; margin-bottom: 26px;}
+  .slide h1 { font-size: 96px; font-weight: 700; line-height: 0.95; letter-spacing: -0.025em; margin: 0; max-width: 1100px; color: #fff;}
+  .footer { display: flex; justify-content: space-between; padding: 0 64px 36px; font-size: 12px; color: rgba(255,255,255,0.5); position: relative;}
+  .footer .left { display: flex; gap: 16px; align-items: center;}
+  .footer .left b { color: rgba(255,255,255,0.8); font-weight: 500;}
+</style></head>
+<body>
+<div class="slide" data-screen-label="01 Cover">
+  <div class="grid"></div>
+  <div class="top">
+    <img class="logo" src="../assets/logos/Payoneer_Master_Logo_OnDark_RGB.png" alt="Payoneer">
+    <div class="pgnum">01</div>
+  </div>
+  <div class="body">
+    <div class="subtitle">Add subtitle</div>
+    <h1>Insert main<br>title here</h1>
+  </div>
+  <div class="footer">
+    <div class="left"><b>Confidential</b><span>|</span><span>Q1 2026 · Town Hall</span></div>
+    <div>25 May 2026</div>
+  </div>
+</div>
+</body></html>

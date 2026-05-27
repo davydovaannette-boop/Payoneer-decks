@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><link rel="stylesheet" href="../colors_and_type.css">
+<title>Closing CTA</title>
+<style>
+  html, body { margin: 0; background: #1E1E28;}
+  .slide {
+    width: 1280px; height: 720px; position: relative; overflow: hidden;
+    background: #1E1E28; color: #fff; font-family: var(--font-family-base);
+    display: flex; flex-direction: column;
+  }
+  .grid {
+    position: absolute; inset: 0; opacity: 0.08;
+    background-image: radial-gradient(circle, #fff 1px, transparent 1.5px);
+    background-size: 36px 36px;
+    mask-image: radial-gradient(ellipse at 25% 60%, #000 25%, transparent 70%);
+  }
+  .top { display: flex; justify-content: space-between; align-items: center; padding: 56px 64px 0; position: relative;}
+  .logo { height: 28px;}
+  .pgnum { font-size: 13px; color: rgba(255,255,255,0.55); font-weight: 600; letter-spacing: .08em;}
+  .body { flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 0 64px; position: relative;}
+  .eyebrow {
+    display: flex; align-items: center; gap: 14px;
+    font-size: 13px; font-weight: 600; color: #fff; letter-spacing: .14em; text-transform: uppercase;
+    margin-bottom: 28px;
+  }
+  .eyebrow .line { width: 48px; height: 2px; background: #C1B1FF; border-radius: 1px;}
+  .slide h1 { font-size: 110px; font-weight: 700; line-height: 0.95; letter-spacing: -.025em; margin: 0 0 28px; color: #fff;}
+  .slide h1 .em { color: #FFCCF2;}
+  .sub { font-size: 22px; line-height: 1.45; color: rgba(255,255,255,0.8); max-width: 720px; margin: 0 0 36px;}
+  .footer { display: flex; justify-content: space-between; padding: 0 64px 36px; font-size: 13px; color: rgba(255,255,255,0.55); position: relative;}
+  .footer a { color: rgba(255,255,255,0.85); text-decoration: none;}
+</style></head>
+<body>
+<div class="slide" data-screen-label="29 Thank you">
+  <div class="grid"></div>
+  <div class="top">
+    <img class="logo" src="../assets/logos/Payoneer_Master_Logo_OnDark_RGB.png" alt="Payoneer">
+    <div class="pgnum">29</div>
+  </div>
+  <div class="body">
+    <div class="eyebrow"><span class="line"></span>Thank you</div>
+    <h1>Wherever your<br>business grows,<br>that's where<br>Payoneer <span class="em">goes.</span></h1>
+    <p class="sub">Questions? Comments? Reach out anytime.</p>
+  </div>
+  <div class="footer">
+    <a href="#">payoneer.com</a>
+    <div>© 2026 Payoneer Inc. · Confidential</div>
+  </div>
+</div>
+</body></html>

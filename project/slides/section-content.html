@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><link rel="stylesheet" href="../colors_and_type.css">
+<title>Section content</title>
+<style>
+  html, body { margin: 0; background: #fff;}
+  .slide {
+    width: 1280px; height: 720px; position: relative; background:#fff;
+    color:#1E1E28; font-family: var(--font-family-base);
+    display: flex; flex-direction: column; padding: 56px 64px;
+  }
+  .top { display:flex; justify-content:space-between; align-items:center;}
+  .logo { height: 26px;}
+  .pgnum { font-size: 13px; color: var(--fg-muted); font-weight: 600; letter-spacing: .08em;}
+  .head { margin: 40px 0 24px; max-width: 1100px;}
+  .eyebrow { font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #0033FF; margin-bottom: 12px;}
+  .slide h1 { font-size: 56px; font-weight: 600; line-height: 1; letter-spacing: -.02em; margin: 0 0 18px; color: #1E1E28;}
+  .sub { font-size: 22px; font-weight: 500; color: #4B4B53; line-height: 1.35; margin: 0; max-width: 900px;}
+  .grid { flex: 1; display: grid; grid-template-columns: 1.2fr 1fr; gap: 56px; margin-top: 24px;}
+  .col p { font-size: 15px; line-height: 1.6; color: #1E1E28; margin: 0 0 14px;}
+  .col p:last-child { margin-bottom: 0;}
+  .side { background: #F1F2F7; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 14px;}
+  .side .label { font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--fg-muted);}
+  .side .fig { font-size: 56px; font-weight: 700; letter-spacing: -.025em; line-height: 1; color: #0033FF;}
+  .side .desc { font-size: 14px; line-height: 1.5; color: #1E1E28;}
+  .footer { display:flex; justify-content:space-between; font-size: 12px; color: var(--fg-muted); margin-top: 24px;}
+</style></head>
+<body>
+<div class="slide" data-screen-label="07 Section content">
+  <div class="top">
+    <img class="logo" src="../assets/logos/Payoneer_Master_Logo_OnWhite_RGB.png" alt="Payoneer">
+    <div class="pgnum">07</div>
+  </div>
+  <div class="head">
+    <div class="eyebrow">Section subheading</div>
+    <h1>The cross-border opportunity has changed.</h1>
+    <p class="sub">Underserved businesses now drive the fastest share of global commerce — but they're still wrestling with platforms designed for someone else.</p>
+  </div>
+  <div class="grid">
+    <div class="col">
+      <p>For most SMBs the first sale into a new market is the easy part. What follows — getting paid, holding currency, navigating compliance, paying suppliers — usually drains more time than the original work.</p>
+      <p>The platforms built for enterprise treasury are too heavy. The consumer tools are too thin. The middle — where ambition actually lives — has been left to a tangle of intermediaries and spreadsheets.</p>
+      <p>That gap is the brief. Removing the friction here is what builds a more reliable, connected cross-border economy.</p>
+    </div>
+    <div class="side">
+      <div class="label">Total addressable market</div>
+      <div class="fig">$280B</div>
+      <div class="desc">Annual cross-border SMB payments volume Payoneer can address, growing ~13% YoY through 2030.</div>
+    </div>
+  </div>
+  <div class="footer"><div>Confidential | Q1 2026 Town Hall</div><div>* Source: McKinsey Global Payments Map, 2026</div></div>
+</div>
+</body></html>

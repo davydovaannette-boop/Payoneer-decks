@@ -4,9 +4,10 @@ import { useCallback, useState } from "react";
 interface Props {
   onUpload: (file: File) => void;
   loading: boolean;
+  error?: string | null;
 }
 
-export default function UploadZone({ onUpload, loading }: Props) {
+export default function UploadZone({ onUpload, loading, error }: Props) {
   const [drag, setDrag] = useState(false);
 
   const handleFile = useCallback(
@@ -86,6 +87,7 @@ export default function UploadZone({ onUpload, loading }: Props) {
           )}
         </label>
 
+        {error && <p style={{ color: "#FF3366", marginTop: 16, fontSize: 13 }}>⚠ {error}</p>}
         <style>{`@keyframes spin { to { transform: rotate(360deg); } }`}</style>
       </div>
     </div>
